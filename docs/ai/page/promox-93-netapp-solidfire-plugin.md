@@ -36,23 +36,27 @@ The details:
 
 ![SolidFire Plugin for PVE 9.3 - add SolidFire LUN](/assets/images/firemox-12-pve93-create-solidfire-volume-details.png)
 
-All it does is create a volume. PVE view of the volume:
+All it does is create a volume. A PVE view of the volume:
 
 ![SolidFire Perl Plugin for PVE 9.3](/assets/images/firemox-09-pve93-perl.png)
 
-SolidFire view:
+A SolidFire view:
 
 ![SolidFire Perl Plugin for PVE 9.3](/assets/images/firemox-10-pve93-solidfire.png)
 
 Then you need to create LVM, VG, datastore using built-in PVE Web UI features for Shared LVM on iSCSI. You can see the rest at the plugin link above.
 
-The new SolidFire plugin uses the API 17 (latest). Because each LUN is independent, there's no centrally saved configuration for SolidFire, so it takes a lot of data to key in for each volume, but the CLI version command is a little easier to use.
+The new SolidFire plugin uses the API 17 (latest). Because each LUN is independent, there's no centrally saved configuration for SolidFire, so a lot of data has to be keyed in to create a volume. The CLI version command is a little easier to use and you can create a wrapper or template that makes that very easy without any copy-paste.
 
-Why even bother? If you work mostly in the Web UI, it might be OK (especially the CLI version). It won't be okay if you create and delete a lot of LUNs every day, or if you need to edit them (there are known limitations regarding updates of edited configuration details in this minimal initial version).
+Should one even bother?
 
-This plugin could be improved so that there's centrally stored configuration, that changes for existing resources are pushed back to array, but:
-- People end up with more bugs. PVE is updated, more bugs. Array software is updated, new bugs. Unexpected network design appears and can't be parsed, even more bugs.
-- Array management password is stored on all PVE boxes (but they aren't in Firemox!)
+If you work mostly in the Web UI and want to stay there, it might be OK (also if you quickly jump into the CLI to add a volume using a wrapper, and then come back). But you can do that from Firemox as well. With the plugin, you're "native", so maybe there's some value in that?
+
+It won't be okay if you create and delete a lot of LUNs every day, or if you need to edit them (there are known limitations in this plugin implementation regarding updates of edited configuration details in this minimal initial version).
+
+This plugin could be improved so that there's a centrally stored configuration, that changes for existing resources are pushed back to array, and more - but:
+- People just end up with more bugs. PVE gets updated, more bugs. Array software gets updated, new bugs. Unexpected network design appears and can't be parsed, even more bugs.
+- Even with this basic plugin, SolidFire volume admin password is stored on all PVE boxes. If you use Firemox, that doesn't happen.
 
 ### Firemox vs. native SolidFire plugin
 
@@ -60,7 +64,7 @@ I think Firemox PowerShell TUI is still better - it lets you do everything in a 
 
 It doesn't store anything on PVE nodes. Storage resources are created directly and configuration pushed to PVE. PVE does not manage storage.
 
-A good PVE plugin would work like TUIs do, but PVE doesn't work like that. I'm not unwilling to use PVE storage plugins, but I don't want to create a plugin that takes compromises that PVE requires. So, I still like my TUIs better.
+A good PVE plugin would work like these TUIs do, but PVE doesn't work like that. I'm not unwilling to use PVE storage plugins, but I don't want to create a plugin that takes compromises that PVE requires. So, I still like my TUIs better and the native plugin is there for those who'd like to give it a try.
 
 ## SANtricity (SANmox)
 

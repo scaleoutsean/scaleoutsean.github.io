@@ -10,6 +10,76 @@ scaleoutSean is I create solutions.
 
 ## Posts
 
+### Storage QoS tools in NetApp SolidFire MCP server 1.1.0
+
+URL: https://blog.scaleoutsean.com/2026/11/29/solidfire-mcp-110.html
+Date: 2026-11-29
+
+For the few remaining SolidFire users out there, if you are automating infrastructure monitoring or management, my recently released [SolidFire MCP Server](/2026/11/23/keep-going-with-netapp-solidfire-mcp-server.html) is a decent building block:
+- Permissive OSS 
+- For a storage OS that is *worthy* of automation. I automate SANtricity because I have to, in order to do things I want to (pure praxeology). I automate SolidFire because it should be done, even years after NetApp stopped selling it
+
+All right, so v1.1.0 - already on Github - has some QoS tools. Show-and-tell:
+
+I have several volumes on a SolidFire demo VM, which is a single-node cluster. Not good, but that's what I have. The top one is one I'm using now (`fio` running a small workload in an LXD container on [PVE 9.3 attached to SolidFire](/2026/11/26/promox-93-netapp-solidfire-plugin.html)).
+
+![QoS - all volumes](/assets/images/solidfire-mcp-10-all-volumes-in-qos-consideration.png)
+
+The way my SolidFire plugin works is if QoS policy isn't specified, defaults take place (50/15000/15000 for Min/Max/Burst).
+
+That's too much for a container, especially on a demo VM where the maximum is only 3,000. The rest of the volumes are idle as I don't have enough RAM in my lab.
+
+**High level, cluster analysis**:
+
+- (1) What tools are available
+- (2) What's the cluster situation related to QoS policies (cluster IOPS resources, for example)
+
+![QoS tools](/assets/images/solidfire-mcp-07-stdio-qos-tools.png)
+
+This can pinpoint discrepancies between QoS settings and the reality on cluster level.
+
+**QoS policies**:
+
+- (1) What QoS policies are available? Any insane or stupid policies? 
+- (2) Anything I should fix or check?
+
+![QoS analysis](/assets/images/solidfire-mcp-08-stdio-qos-tools-analysis.png)
+
+You may have hundreds or thousands of volumes and tens of storage QoS policies. You should fix policies first, and then re-tag volumes, so we look at QoS policies first.
+
+The PVE volume's QoS policy is identified as one that stands out.
+
+**QoS recommendations**: 
+
+- (1) How to fix anything that stands out
+- (2) Live analysis for concrete recommendations
+ 
+![QoS recommendations](/assets/images/solidfire-mcp-09-stdio-qos-tools-volume-analysis.png)
+
+That's pretty good, actually! 
+
+I thought I wouldn't be able to get any good examples from this very simple environment, but it works reasonably well. (2) shows how even simple **live** performance analysis can be done without [SFC](https://github.com/scaleoutsean/sfc) which is pretty amazing.
+
+You can see even Normalized IOPS, something that people normally don't check because it's harder to work with them for humans. Not to mention that 90% of technical sellers don't even know about this, so how would you even find about it (unless you dig though the docs and API), which not many do. 
+
+We can also query about volumes for particular tenant, if you want to narrow the scope.
+ 
+## What could have been
+
+SolidFire keeps only current stats and some short history, so it's not possible to give advice on trends or make recommendations on anything but current situation, which simply isn't useful for QoS policy management.
+
+But sampling works fine and hints at the possibilities. 
+
+SolidFire CSI tags volumes with Kubernetes properties. An MCP server could look into Kubernetes workloads that use the DB that uses a volume on SolidFire. 
+
+If I bundled SolidFire MCP server with [SFC](https://github.com/scaleoutsean/sfc) stack, I could create tools that use InfluxDB data and propose decisions with human in the loop (e.g. simple Slack queries (`I recommend QoS policy Bronze->Gold on the volume pg-durable. Y/n?`)), or Service Now ("request from SolidFire MCP server").
+
+All of that could have been done years ago and because SolidFire, unlike many other arrays not from this decade, is actually suitable for that.
+
+For now, the new QoS tools exist to help users save time spotting obvious problems, but do not make any changes to your system. They're available in `stdio` mode only because that's required for any API access. You don't need admin credentials for read-only access.
+
+---
+
 ### Storage plugins for Proxmox 9.3 with NetApp SolidFire (Firemox) and E-Series (SANmox)
 
 URL: https://blog.scaleoutsean.com/2026/11/26/promox-93-netapp-solidfire-plugin.html
@@ -49,23 +119,27 @@ The details:
 
 ![SolidFire Plugin for PVE 9.3 - add SolidFire LUN](/assets/images/firemox-12-pve93-create-solidfire-volume-details.png)
 
-All it does is create a volume. PVE view of the volume:
+All it does is create a volume. A PVE view of the volume:
 
 ![SolidFire Perl Plugin for PVE 9.3](/assets/images/firemox-09-pve93-perl.png)
 
-SolidFire view:
+A SolidFire view:
 
 ![SolidFire Perl Plugin for PVE 9.3](/assets/images/firemox-10-pve93-solidfire.png)
 
 Then you need to create LVM, VG, datastore using built-in PVE Web UI features for Shared LVM on iSCSI. You can see the rest at the plugin link above.
 
-The new SolidFire plugin uses the API 17 (latest). Because each LUN is independent, there's no centrally saved configuration for SolidFire, so it takes a lot of data to key in for each volume, but the CLI version command is a little easier to use.
+The new SolidFire plugin uses the API 17 (latest). Because each LUN is independent, there's no centrally saved configuration for SolidFire, so a lot of data has to be keyed in to create a volume. The CLI version command is a little easier to use and you can create a wrapper or template that makes that very easy without any copy-paste.
 
-Why even bother? If you work mostly in the Web UI, it might be OK (especially the CLI version). It won't be okay if you create and delete a lot of LUNs every day, or if you need to edit them (there are known limitations regarding updates of edited configuration details in this minimal initial version).
+Should one even bother?
 
-This plugin could be improved so that there's centrally stored configuration, that changes for existing resources are pushed back to array, but:
-- People end up with more bugs. PVE is updated, more bugs. Array software is updated, new bugs. Unexpected network design appears and can't be parsed, even more bugs.
-- Array management password is stored on all PVE boxes (but they aren't in Firemox!)
+If you work mostly in the Web UI and want to stay there, it might be OK (also if you quickly jump into the CLI to add a volume using a wrapper, and then come back). But you can do that from Firemox as well. With the plugin, you're "native", so maybe there's some value in that?
+
+It won't be okay if you create and delete a lot of LUNs every day, or if you need to edit them (there are known limitations in this plugin implementation regarding updates of edited configuration details in this minimal initial version).
+
+This plugin could be improved so that there's a centrally stored configuration, that changes for existing resources are pushed back to array, and more - but:
+- People just end up with more bugs. PVE gets updated, more bugs. Array software gets updated, new bugs. Unexpected network design appears and can't be parsed, even more bugs.
+- Even with this basic plugin, SolidFire volume admin password is stored on all PVE boxes. If you use Firemox, that doesn't happen.
 
 ### Firemox vs. native SolidFire plugin
 
@@ -73,7 +147,7 @@ I think Firemox PowerShell TUI is still better - it lets you do everything in a 
 
 It doesn't store anything on PVE nodes. Storage resources are created directly and configuration pushed to PVE. PVE does not manage storage.
 
-A good PVE plugin would work like TUIs do, but PVE doesn't work like that. I'm not unwilling to use PVE storage plugins, but I don't want to create a plugin that takes compromises that PVE requires. So, I still like my TUIs better.
+A good PVE plugin would work like these TUIs do, but PVE doesn't work like that. I'm not unwilling to use PVE storage plugins, but I don't want to create a plugin that takes compromises that PVE requires. So, I still like my TUIs better and the native plugin is there for those who'd like to give it a try.
 
 ## SANtricity (SANmox)
 
