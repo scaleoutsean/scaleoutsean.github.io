@@ -35,6 +35,8 @@ For some, more of the same is not good enough. Here's what you can do today and 
 
 ![StorageGRID CSP vs OpenSharing](/assets/images/storagegrid-archiving-02-opensharing-vs-csp.png)
 
+What is not very obvious from this diagram is that archive data access (blue/cold path) is not just "logical"; datalake uses S3 to access each object store. If archive datastore is fast, your archive access will be fast. You can run your datalake node close to that archive, too.
+
 My OpenSharing server implementation and SGII demonstrate the concept.
 
 This (tables in buckets, with datalake clients) is a more difficult scenario compared to the simpler OpenSharing volume shares, but [even that is not a problem](/2026/09/08/opensharing-data-mobility-netapp-eseries-storagegrid.html#appendix-a-datalake-table-migration).
