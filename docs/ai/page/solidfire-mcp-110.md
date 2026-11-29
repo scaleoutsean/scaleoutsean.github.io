@@ -14,7 +14,7 @@ I have several volumes on a SolidFire demo VM, which is a single-node cluster. N
 
 The way my SolidFire plugin works is if QoS policy isn't specified, defaults take place (50/15000/15000 for Min/Max/Burst).
 
-That's too much for a container, especially on a demo VM where the maximum is only 3,000. The rest of the volumes are idle as I don't have enough RAM in my lab.
+That's too much for a container, especially on a demo VM which can do only 3,000. The rest of the volumes are idle as I don't have enough RAM in my lab.
 
 **High level, cluster analysis**:
 
@@ -45,11 +45,11 @@ The PVE volume's QoS policy is identified as one that stands out.
 
 That's pretty good, actually! 
 
-I thought I wouldn't be able to get any good examples from this very simple environment, but it works reasonably well. (2) shows how even simple **live** performance analysis can be done without [SFC](https://github.com/scaleoutsean/sfc) which is pretty amazing.
+I thought I wouldn't be able to get any good examples from this very simple environment, but it works reasonably well. (2) shows how even simple **live** performance analysis can be done without [SFC](https://github.com/scaleoutsean/sfc), which is pretty amazing.
 
-You can see even Normalized IOPS, something that people normally don't check because it's harder to work with them for humans. Not to mention that 90% of technical sellers don't even know about this, so how would you even find about it (unless you dig though the docs and API), which not many do. 
+You can see even Normalized IOPS, something that people normally don't check because it's harder for humans. Not to mention that 90% of technical sellers don't even know about Normalized IOPS in SolidFire.
 
-We can also query about volumes for particular tenant, if you want to narrow the scope.
+We can also query MCP about volumes for particular tenant, if we want to narrow the scope.
  
 ## What could have been
 

@@ -32,12 +32,14 @@ If you're in a multi-decade autopilot mode and "more of the same" gets you where
 
 For some, that is not enough. Here's what you can do today and for free.
 
-- (1) Use StorageGRID snapshots to create incremental read-only copies of your buckets that can be easily diff-synced to any destination
-- (2) Virtualize your S3 services with OpenSharing. Six weeks from now (meaning, in early 2027), in order to move that 2026 data to AWS Glacier, you need a minute long window of "read-only" access before you can re-point `data-2026` at a prefix ("path") in the archive bucket. That read-only window needs to last only long enough for the last diff-sync in SGII or other tool you use.
+- (1) Use StorageGRID snapshots to create incremental read-only copies of your buckets that can be easily diff-synced to any destination. By "any", I mean "not just those that CSP supports".
+- (2) Virtualize your S3 services with OpenSharing.
 
 ![StorageGRID CSP vs OpenSharing](/assets/images/storagegrid-archiving-02-opensharing-vs-csp.png)
 
-What is not very obvious from this diagram is that archive data access (blue/cold path) is not just "logical"; datalake uses S3 client to directly access each object store. If archive datastore is fast, your archive access will be fast. And you can run some of your datalake nodes *close* to that archive bucket, too.
+Six weeks from now (meaning, in early 2027), in order to move that 2026 data to AWS Standard-IA or other destination, you need a minute long window of "read-only" access before you can re-point `data-2026` at a prefix ("path") in the archive bucket. That read-only window needs to last only long enough for the last diff-sync in SGII or other tool you use.
+
+What is not very obvious from this diagram is that archive data access (blue/cold path) is not just "logical"; datalake uses S3 client to directly access each object store. If your archive datastore is fast, your archive access will be fast. And you can run some of your datalake nodes *close* to that archive bucket, too.
 
 My OpenSharing server implementation and SGII demonstrate the concept.
 

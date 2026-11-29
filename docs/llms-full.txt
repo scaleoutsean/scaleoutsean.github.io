@@ -45,12 +45,14 @@ If you're in a multi-decade autopilot mode and "more of the same" gets you where
 
 For some, that is not enough. Here's what you can do today and for free.
 
-- (1) Use StorageGRID snapshots to create incremental read-only copies of your buckets that can be easily diff-synced to any destination
-- (2) Virtualize your S3 services with OpenSharing. Six weeks from now (meaning, in early 2027), in order to move that 2026 data to AWS Glacier, you need a minute long window of "read-only" access before you can re-point `data-2026` at a prefix ("path") in the archive bucket. That read-only window needs to last only long enough for the last diff-sync in SGII or other tool you use.
+- (1) Use StorageGRID snapshots to create incremental read-only copies of your buckets that can be easily diff-synced to any destination. By "any", I mean "not just those that CSP supports".
+- (2) Virtualize your S3 services with OpenSharing.
 
 ![StorageGRID CSP vs OpenSharing](/assets/images/storagegrid-archiving-02-opensharing-vs-csp.png)
 
-What is not very obvious from this diagram is that archive data access (blue/cold path) is not just "logical"; datalake uses S3 client to directly access each object store. If archive datastore is fast, your archive access will be fast. And you can run some of your datalake nodes *close* to that archive bucket, too.
+Six weeks from now (meaning, in early 2027), in order to move that 2026 data to AWS Standard-IA or other destination, you need a minute long window of "read-only" access before you can re-point `data-2026` at a prefix ("path") in the archive bucket. That read-only window needs to last only long enough for the last diff-sync in SGII or other tool you use.
+
+What is not very obvious from this diagram is that archive data access (blue/cold path) is not just "logical"; datalake uses S3 client to directly access each object store. If your archive datastore is fast, your archive access will be fast. And you can run some of your datalake nodes *close* to that archive bucket, too.
 
 My OpenSharing server implementation and SGII demonstrate the concept.
 
@@ -75,7 +77,7 @@ I have several volumes on a SolidFire demo VM, which is a single-node cluster. N
 
 The way my SolidFire plugin works is if QoS policy isn't specified, defaults take place (50/15000/15000 for Min/Max/Burst).
 
-That's too much for a container, especially on a demo VM where the maximum is only 3,000. The rest of the volumes are idle as I don't have enough RAM in my lab.
+That's too much for a container, especially on a demo VM which can do only 3,000. The rest of the volumes are idle as I don't have enough RAM in my lab.
 
 **High level, cluster analysis**:
 
@@ -106,11 +108,11 @@ The PVE volume's QoS policy is identified as one that stands out.
 
 That's pretty good, actually! 
 
-I thought I wouldn't be able to get any good examples from this very simple environment, but it works reasonably well. (2) shows how even simple **live** performance analysis can be done without [SFC](https://github.com/scaleoutsean/sfc) which is pretty amazing.
+I thought I wouldn't be able to get any good examples from this very simple environment, but it works reasonably well. (2) shows how even simple **live** performance analysis can be done without [SFC](https://github.com/scaleoutsean/sfc), which is pretty amazing.
 
-You can see even Normalized IOPS, something that people normally don't check because it's harder to work with them for humans. Not to mention that 90% of technical sellers don't even know about this, so how would you even find about it (unless you dig though the docs and API), which not many do. 
+You can see even Normalized IOPS, something that people normally don't check because it's harder for humans. Not to mention that 90% of technical sellers don't even know about Normalized IOPS in SolidFire.
 
-We can also query about volumes for particular tenant, if you want to narrow the scope.
+We can also query MCP about volumes for particular tenant, if we want to narrow the scope.
  
 ## What could have been
 
