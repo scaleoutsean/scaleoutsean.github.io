@@ -79,7 +79,7 @@
 
   <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Acting Technologist Feed">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://blog.scaleoutsean.com/2026/11/29/storagegrid-archive-cloud-pools-opensharing.html#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://blog.scaleoutsean.com/2026/11/29/storagegrid-archive-cloud-pools-opensharing.html"},"headline":"StorageGRID archiving - how it started vs how it's going","description":"S3 archives - from archive nodes to Cloud Storage Pools to.. maybe OpenSharing?","datePublished":"2026-11-29T00:00:00+08:00","dateModified":"2026-11-29T00:00:00+08:00","author":{"@type":"Person","@id":"https://blog.scaleoutsean.com/#scaleoutsean"},"publisher":{"@type":"Person","@id":"https://blog.scaleoutsean.com/#scaleoutsean"},"isPartOf":{"@id":"https://blog.scaleoutsean.com/#website"},"image":"https://blog.scaleoutsean.com/assets/images/storagegrid-archiving-01-archive-and-csp.png","keywords":["s3","tivoli","archiving","opensharing"],"about":[{"@type":"Thing","name":"storage"},{"@type":"Thing","name":"ai"},{"@type":"Thing","name":"storagegrid"}],"wordCount":401,"articleBody":"S3 archives - from archive nodes to Cloud Storage Pools to.. maybe OpenSharing?"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://blog.scaleoutsean.com/2026/11/29/storagegrid-archive-cloud-pools-opensharing.html#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://blog.scaleoutsean.com/2026/11/29/storagegrid-archive-cloud-pools-opensharing.html"},"headline":"StorageGRID archiving - how it started vs how it's going","description":"S3 archives - from archive nodes to Cloud Storage Pools to.. maybe OpenSharing?","datePublished":"2026-11-29T00:00:00+08:00","dateModified":"2026-11-29T00:00:00+08:00","author":{"@type":"Person","@id":"https://blog.scaleoutsean.com/#scaleoutsean"},"publisher":{"@type":"Person","@id":"https://blog.scaleoutsean.com/#scaleoutsean"},"isPartOf":{"@id":"https://blog.scaleoutsean.com/#website"},"image":"https://blog.scaleoutsean.com/assets/images/storagegrid-archiving-01-archive-and-csp.png","keywords":["s3","tivoli","archiving","opensharing"],"about":[{"@type":"Thing","name":"storage"},{"@type":"Thing","name":"ai"},{"@type":"Thing","name":"storagegrid"}],"wordCount":477,"articleBody":"S3 archives - from archive nodes to Cloud Storage Pools to.. maybe OpenSharing?"}]}
 </script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -221,7 +221,7 @@
       <span class="page__meta-readtime">
         <i class="far fa-clock" aria-hidden="true"></i>
         
-          1 minute read
+          2 minute read
         
       </span>
     
@@ -253,17 +253,17 @@
 
 <h2 id="how-its-going">How it's going</h2>
 
-<p>Cloud Storage Pools replaced archive nodes. There was an overlap of half a decade if not more, and archive node role got eventually retired.</p>
+<p>Cloud Storage Pools replaced archive nodes. There was an overlap of half a decade if not more, and the archive node role got eventually retired.</p>
 
-<p>Where we used to have ILM rules that make that archived copy - sole, or "one of" - to archive node (1) and Tivoli took care of the rest, now that archive copy is instead made by an S3 or other client (in (2)) working on objects placed into a virtual storage pool and deal with one of the supported pool backends.</p>
+<p>Where we used to have ILM rules that make that archived copy - sole, or "one of" - to an archive node (1) and Tivoli client took care of the rest, now that archive copy is created by an S3 or other client (in (2)) working on objects placed into a virtual storage pool and deal with one of the supported pool backends.</p>
 
 <p><img src="/assets/images/storagegrid-archiving-01-archive-and-csp.png" alt="StorageGRID Archive vs. CSP" /></p>
 
-<p>Cloud Storage Pool (CSP) is not very different.</p>
+<p>Cloud Storage Pool (CSP) is not very different from archive nodes. One less obvious improvement is data isn't copied to a cloud storage pool node; it's just a tag that serves to map an object entry to StorageGRID CSP configuration.</p>
+
+<p>But you still have no way to properly access your archives if your grid fails. And you still can't access your archive directly, which is a different point (because even when your grid is up, it may not have enough bandwidth to serve both live and archive data).</p>
 
 <p>Many tape archiving applications added their own S3 gateway (with some persistent disk cache, usually), so now clients can work the way CSP works and there's a buffer in front of that same tape library. It's a bit better than it was.</p>
-
-<p>You still have no way to properly access your archives if your grid fails, etc.</p>
 
 <h2 id="how-its-not-yet-going">How it's not yet going</h2>
 
@@ -273,14 +273,14 @@
 
 <ul>
   <li>(1) Use StorageGRID snapshots to create incremental read-only copies of your buckets that can be easily diff-synced to any destination</li>
-  <li>(2) Virtualize your S3 services with OpenSharing. Six weeks from now (meaning, in early 2027), in order to move that 2026 data to AWS Glacier, you need a minute long window of "read-only" access before you can re-point <code class="language-plaintext highlighter-rouge">data-2026</code> at a prefix in the archive bucket. Read-only window needs to last only long enough for the last diff-sync in SGII or other tool you use.</li>
+  <li>(2) Virtualize your S3 services with OpenSharing. Six weeks from now (meaning, in early 2027), in order to move that 2026 data to AWS Glacier, you need a minute long window of "read-only" access before you can re-point <code class="language-plaintext highlighter-rouge">data-2026</code> at a prefix ("path") in the archive bucket. That read-only window needs to last only long enough for the last diff-sync in SGII or other tool you use, which would be minutes.</li>
 </ul>
 
 <p><img src="/assets/images/storagegrid-archiving-02-opensharing-vs-csp.png" alt="StorageGRID CSP vs OpenSharing" /></p>
 
 <p>My OpenSharing server implementation and SGII demonstrate the concept.</p>
 
-<p>This (tables, with datalake clients) is a more difficult scenario compared to simpler OpenSharing volume shares, but <a href="/2026/09/08/opensharing-data-mobility-netapp-eseries-storagegrid.html#appendix-a-datalake-table-migration">even that is not a problem</a>.</p>
+<p>This (tables in buckets, with datalake clients) is a more difficult scenario compared to the simpler OpenSharing volume shares, but <a href="/2026/09/08/opensharing-data-mobility-netapp-eseries-storagegrid.html#appendix-a-datalake-table-migration">even that is not a problem</a>.</p>
 
         
       </section>
@@ -353,7 +353,7 @@
       
   <nav class="pagination">
     
-      <a href="/2026/11/29/solidfire-mcp-110.html" class="pagination--pager" title="Storage QoS tools in NetApp SolidFire MCP server 1.1.0">Previous</a>
+      <a href="/2026/11/29/solidfire-mcp-110.html" class="pagination--pager" title="Storage QoS tools in NetApp SolidFire MCP server v1.1.0">Previous</a>
     
     
       <a href="#" class="pagination--pager disabled">Next</a>
@@ -552,7 +552,7 @@
       <span class="page__meta-readtime">
         <i class="far fa-fw fa-clock" aria-hidden="true"></i>
         
-          1 minute read
+          2 minute read
         
       </span>
     

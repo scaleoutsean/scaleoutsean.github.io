@@ -2921,7 +2921,7 @@ var store = [{
         "url": "/2026/11/26/promox-93-netapp-solidfire-plugin.html",
         "teaser": null
       },{
-        "title": "Storage QoS tools in NetApp SolidFire MCP server 1.1.0",
+        "title": "Storage QoS tools in NetApp SolidFire MCP server v1.1.0",
         "excerpt":"For the few remaining SolidFire users out there, if you are automating infrastructure monitoring or management, my recently released SolidFire MCP Server is a decent building block: Permissive OSS For a storage OS that is worthy of automation. I automate SANtricity because I have to, in order to do things...","categories": ["storage","ai","solidfire"],
         "tags": ["agent","ai","mcp","netapp","solidfire"],
         "url": "/2026/11/29/solidfire-mcp-110.html",
@@ -2952,7 +2952,7 @@ var store = [{
     "excerpt":"About this site Posts by Category Docochat Docosearch Home Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi performance api python f5 ingress...","url": "https://blog.scaleoutsean.com/page-archive/"
   },{
     "title": "Post Archive",
-    "excerpt":"StorageGRID archiving - how it started vs how it’s going 2026-11-29 00:00 1 minute read How It Started vs. How It’s Going - from archive to CSP to OpenSharing Storage QoS tools in NetApp SolidFire MCP server 1.1.0 2026-11-29 00:00 2 minute read Deploy SolidFire MCP in stdio mode and...","url": "https://blog.scaleoutsean.com/archive/"
+    "excerpt":"StorageGRID archiving - how it started vs how it’s going 2026-11-29 00:00 2 minute read How It Started vs. How It’s Going - from archive to CSP to OpenSharing Storage QoS tools in NetApp SolidFire MCP server v1.1.0 2026-11-29 00:00 2 minute read Deploy SolidFire MCP in stdio mode and...","url": "https://blog.scaleoutsean.com/archive/"
   },{
     "title": "Projects",
     "excerpt":"Presentations This is a recent and experimental section added in April 2026. I manually create simple, accessible presentation-like notes in the HTML format for the situations where sharing in the browser is better overall. Presentation Description NetApp E-Series in Proxmox Ecosystem Presentation on NetApp E-Series with Proxmox (PVE, PBS) NetApp...","url": "https://blog.scaleoutsean.com/projects.html"

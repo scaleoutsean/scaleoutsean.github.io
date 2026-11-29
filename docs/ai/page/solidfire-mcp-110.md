@@ -1,10 +1,10 @@
-# Storage QoS tools in NetApp SolidFire MCP server 1.1.0
+# Storage QoS tools in NetApp SolidFire MCP server v1.1.0
 
 Explains what exactly was added, what it is, and how it works
 
 For the few remaining SolidFire users out there, if you are automating infrastructure monitoring or management, my recently released [SolidFire MCP Server](/2026/11/23/keep-going-with-netapp-solidfire-mcp-server.html) is a decent building block:
 - Permissive OSS 
-- For a storage OS that is *worthy* of automation. I automate SANtricity because I have to, in order to do things I want to (pure praxeology). I automate SolidFire because it should be done, even years after NetApp stopped selling it
+- For a storage OS that is *worthy* of automation. I automate SANtricity because I have to, in order to do things I want to (pure praxeology). I automate SolidFire because it's easy, enjoyable and might be useful to others
 
 All right, so v1.1.0 - already on Github - has some QoS tools. Show-and-tell:
 
