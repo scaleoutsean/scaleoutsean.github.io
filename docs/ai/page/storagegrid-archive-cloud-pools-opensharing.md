@@ -22,7 +22,9 @@ Cloud Storage Pool (CSP) is not very different from archive nodes. One less obvi
 
 But you still have no way to properly access your archives if your grid fails. And you still can't access your archive directly, which is a different point (because even when your grid is up, it may not have enough bandwidth to serve both live and archive data).
 
-Many tape archiving applications added their own S3 gateway (with some persistent disk cache, usually), so now clients can work the way CSP works and there's a buffer in front of that same tape library. It's a bit better than it was.
+Many tape archiving applications added their own S3 gateway (with some persistent disk cache, usually), so now clients can work the way CSP works and there's a buffer in front of that same tape library. StorageGRID archive nodes used to be that "persistent tape buffer/cache" and now the tape guys have their own. And you can still use CSP to archive objects to tape libraries hidden behind the tape guys' S3 gateways (PoINT S3 Gateway, BlackPearl Object Gateway, and others).
+
+It's better than it was.
 
 ## How it's not yet going
 
@@ -35,7 +37,7 @@ For some, more of the same is not good enough. Here's what you can do today and 
 
 ![StorageGRID CSP vs OpenSharing](/assets/images/storagegrid-archiving-02-opensharing-vs-csp.png)
 
-What is not very obvious from this diagram is that archive data access (blue/cold path) is not just "logical"; datalake uses S3 to access each object store. If archive datastore is fast, your archive access will be fast. You can run your datalake node close to that archive, too.
+What is not very obvious from this diagram is that archive data access (blue/cold path) is not just "logical"; datalake uses S3 client to directly access each object store. If archive datastore is fast, your archive access will be fast. And you can run your datalake node *close* to that archive bucket, too
 
 My OpenSharing server implementation and SGII demonstrate the concept.
 
