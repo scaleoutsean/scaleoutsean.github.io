@@ -2927,6 +2927,12 @@ var store = [{
         "url": "/2026/11/29/solidfire-mcp-110.html",
         "teaser": null
       },{
+        "title": "StorageGRID archiving - how it started vs how it's going",
+        "excerpt":"How it started Optionally, each of your StorageGRID system’s data center sites can be deployed with an Archive Node, which allows you to connect to a targeted external archival storage system, such as Tivoli Storage Manager (TSM). - source So, StorageGRID admin creates an “archive node” role where Tivoli client...","categories": ["storage","ai","storagegrid"],
+        "tags": ["s3","tivoli","archiving","opensharing"],
+        "url": "/2026/11/29/storagegrid-archive-cloud-pools-opensharing.html",
+        "teaser": null
+      },{
     "title": "About this site",
     "excerpt":"About me I create solutions. The blog title and motto come from the theory of human action (praxeology). Disclaimer The content of this site and opinions expressed on it are personal. The site does not provide technical or other advice to my employer’s customers or other people out there. Content...","url": "https://blog.scaleoutsean.com/about/"
   },{
@@ -2946,7 +2952,7 @@ var store = [{
     "excerpt":"About this site Posts by Category Docochat Docosearch Home Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi performance api python f5 ingress...","url": "https://blog.scaleoutsean.com/page-archive/"
   },{
     "title": "Post Archive",
-    "excerpt":"Storage QoS tools in NetApp SolidFire MCP server 1.1.0 2026-11-29 00:00 2 minute read Deploy SolidFire MCP in stdio mode and get QoS analysis and advice for FREE. For 2027, of course. Storage plugins for Proxmox 9.3 with NetApp SolidFire (Firemox) and E-Series (SANmox) 2026-11-26 00:00 8 minute read SANmox...","url": "https://blog.scaleoutsean.com/archive/"
+    "excerpt":"StorageGRID archiving - how it started vs how it’s going 2026-11-29 00:00 1 minute read How It Started vs. How It’s Going - from archive to CSP to OpenSharing Storage QoS tools in NetApp SolidFire MCP server 1.1.0 2026-11-29 00:00 2 minute read Deploy SolidFire MCP in stdio mode and...","url": "https://blog.scaleoutsean.com/archive/"
   },{
     "title": "Projects",
     "excerpt":"Presentations This is a recent and experimental section added in April 2026. I manually create simple, accessible presentation-like notes in the HTML format for the situations where sharing in the browser is better overall. Presentation Description NetApp E-Series in Proxmox Ecosystem Presentation on NetApp E-Series with Proxmox (PVE, PBS) NetApp...","url": "https://blog.scaleoutsean.com/projects.html"
@@ -4732,6 +4738,12 @@ var store = [{
   },{
     "title": "siem",
     "excerpt":"","url": "https://blog.scaleoutsean.com/tags/siem/"
+  },{
+    "title": "tivoli",
+    "excerpt":"","url": "https://blog.scaleoutsean.com/tags/tivoli/"
+  },{
+    "title": "archiving",
+    "excerpt":"","url": "https://blog.scaleoutsean.com/tags/archiving/"
   },{
     "title": "projects",
     "excerpt":"","url": "https://blog.scaleoutsean.com/categories/projects/"

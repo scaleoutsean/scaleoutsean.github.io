@@ -1,0 +1,40 @@
+# StorageGRID archiving - how it started vs how it's going
+
+S3 archives - from archive nodes to Cloud Storage Pools to.. maybe OpenSharing?
+
+## How it started
+
+> Optionally, each of your StorageGRID system's data center sites can be deployed with an Archive Node, which allows you to connect to a targeted external archival storage system, such as Tivoli Storage Manager (TSM). - [source](https://docs.netapp.com/us-en/storagegrid-115/admin/managing-archive-nodes.html)
+
+So, StorageGRID admin creates an "archive node" role where Tivoli client is deployed and moves data to/from Tivoli's archive.
+
+That's how it was.
+
+## How it's going
+
+Cloud Storage Pools replaced archive nodes. There was an overlap of half a decade if not more, and archive node role got eventually retired.
+
+Where we used to have ILM rules that make that archived copy - sole, or "one of" - to archive node (1) and Tivoli took care of the rest, now that archive copy is instead made by an S3 or other client (in (2)) working on objects placed into a virtual storage pool and deal with one of the supported pool backends.
+
+![StorageGRID Archive vs. CSP](/assets/images/storagegrid-archiving-01-archive-and-csp.png)
+
+Cloud Storage Pool (CSP) is not very different. 
+
+Many tape archiving applications added their own S3 gateway (with some persistent disk cache, usually), so now clients can work the way CSP works and there's a buffer in front of that same tape library. It's a bit better than it was.
+
+You still have no way to properly access your archives if your grid fails, etc.
+
+## How it's not yet going
+
+If you're running in autopilot mode and "more of the same" gets you where you want to be, fine.
+
+For some, more of the same is not good enough. Here's what you can do today and for free.
+
+- (1) Use StorageGRID snapshots to create incremental read-only copies of your buckets that can be easily diff-synced to any destination
+- (2) Virtualize your S3 services with OpenSharing. Six weeks from now (meaning, in early 2027), in order to move that 2026 data to AWS Glacier, you need a minute long window of "read-only" access before you can re-point `data-2026` at a prefix in the archive bucket. Read-only window needs to last only long enough for the last diff-sync in SGII or other tool you use.
+
+![StorageGRID CSP vs OpenSharing](/assets/images/storagegrid-archiving-02-opensharing-vs-csp.png)
+
+My OpenSharing server implementation and SGII demonstrate the concept.
+
+This (tables, with datalake clients) is a more difficult scenario compared to simpler OpenSharing volume shares, but [even that is not a problem](/2026/09/08/opensharing-data-mobility-netapp-eseries-storagegrid.html#appendix-a-datalake-table-migration).
