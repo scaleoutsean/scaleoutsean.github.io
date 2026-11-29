@@ -59,7 +59,7 @@ But sampling works fine and hints at the possibilities.
 
 SolidFire CSI tags volumes with Kubernetes properties. An MCP server could look into Kubernetes workloads that use the DB that uses a volume on SolidFire. 
 
-If I bundled SolidFire MCP server with [SFC](https://github.com/scaleoutsean/sfc) stack, I could create tools that use InfluxDB data and propose decisions with human in the loop (e.g. simple Slack queries (`I recommend QoS policy Bronze->Gold on the volume pg-durable. Y/n?`)), or Service Now ("request from SolidFire MCP server").
+If I bundled SolidFire MCP server with [SFC](https://github.com/scaleoutsean/sfc) stack, I could create tools that use InfluxDB data and propose decisions with human in the loop (e.g. simple Slack queries (`Change of QoS policy (Bronze->Gold) on pg-durable because reasons. Y/n?`)), or Service Now ("Approval required from SolidFire MCP on cluster dc01").
 
 All of that could have been done years ago and because SolidFire, unlike many other arrays not from this decade, is actually suitable for that.
 
