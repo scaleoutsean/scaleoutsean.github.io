@@ -2933,6 +2933,12 @@ var store = [{
         "url": "/2026/11/29/storagegrid-archive-cloud-pools-opensharing.html",
         "teaser": null
       },{
+        "title": "OpenSharing enhances security of MCP with on-premises Object Stores",
+        "excerpt":"My previous post showed how OpenSharing solves a several problems people create when they use Cloud Storage Pools to solve other problems. Here’s another thing I just realized: Without OpenSharing, the client - and MCP server - normally need access to S3 keys when MCP server helps with something that...","categories": ["storage","ai","storagegrid"],
+        "tags": ["s3","mcp","opensharing","powershell"],
+        "url": "/2026/12/01/storagegrid-mcp-opensharing.html",
+        "teaser": null
+      },{
     "title": "About this site",
     "excerpt":"About me I create solutions. The blog title and motto come from the theory of human action (praxeology). Disclaimer The content of this site and opinions expressed on it are personal. The site does not provide technical or other advice to my employer’s customers or other people out there. Content...","url": "https://blog.scaleoutsean.com/about/"
   },{
@@ -2952,7 +2958,7 @@ var store = [{
     "excerpt":"About this site Posts by Category Docochat Docosearch Home Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi performance api python f5 ingress...","url": "https://blog.scaleoutsean.com/page-archive/"
   },{
     "title": "Post Archive",
-    "excerpt":"StorageGRID archiving - how it started vs how it’s going 2026-11-29 00:00 2 minute read How It Started vs. How It’s Going - from archive to CSP to OpenSharing Storage QoS tools in NetApp SolidFire MCP server v1.1.0 2026-11-29 00:00 2 minute read Deploy SolidFire MCP in stdio mode and...","url": "https://blog.scaleoutsean.com/archive/"
+    "excerpt":"OpenSharing enhances security of MCP with on-premises Object Stores 2026-12-01 00:00 1 minute read OpenSharing enhances security of MCP used with on-premises object stores StorageGRID archiving - how it started vs how it’s going 2026-11-29 00:00 2 minute read How It Started vs. How It’s Going - from archive to...","url": "https://blog.scaleoutsean.com/archive/"
   },{
     "title": "Projects",
     "excerpt":"Presentations This is a recent and experimental section added in April 2026. I manually create simple, accessible presentation-like notes in the HTML format for the situations where sharing in the browser is better overall. Presentation Description NetApp E-Series in Proxmox Ecosystem Presentation on NetApp E-Series with Proxmox (PVE, PBS) NetApp...","url": "https://blog.scaleoutsean.com/projects.html"
