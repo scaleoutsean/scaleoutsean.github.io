@@ -2940,8 +2940,8 @@ var store = [{
         "teaser": null
       },{
         "title": "NodeJS client for SANtricity (NetApp E-Series)",
-        "excerpt":"Simplest answer: create your client The other one: use my SANtricity client library import { createClient } from \"santricity-client\"; const client = await createClient({ baseUrl: \"https://array01.example.com:8443/devmgr/v2\", username: \"admin\", password: \"secret\", systemId: \"600A098000F63714000000005E79C17C\", releaseVersion: \"12.1\", }); try { const pools = await client.call(\"pools.list\"); const volume = await client.call(\"volumes.get\", [\"02000000...\"]); const custom...","categories": ["storage","e-series"],
-        "tags": ["netapp","javascript","nodejs"],
+        "excerpt":"How to do it? Simplest answer: create your client The other one: use my SANtricity client library import { createClient } from \"santricity-client\"; const client = await createClient({ baseUrl: \"https://array01.example.com:8443/devmgr/v2\", username: \"admin\", password: \"secret\", systemId: \"600A098000F63714000000005E79C17C\", releaseVersion: \"12.1\", }); try { const pools = await client.call(\"pools.list\"); const volume = await...","categories": ["storage","e-series"],
+        "tags": ["netapp","javascript","nodejs","santricity"],
         "url": "/2026/12/04/santricity-client-nodejs.html",
         "teaser": null
       },{

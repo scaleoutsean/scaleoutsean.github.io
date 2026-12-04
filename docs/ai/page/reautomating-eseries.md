@@ -129,4 +129,4 @@ The real - and intended - outcome isn't "X visitors" or "Y stargazers", but the 
 
 ### 2026/12/04
 
-Since SANtricity Client library version [0.3.4](https://github.com/scaleoutsean/santricity-client/releases/tag/0.3.4), JavaScript users don't have to start from scratch.
+Since SANtricity Client library version [0.3.4](https://github.com/scaleoutsean/santricity-client/releases/tag/0.3.4), JavaScript users don't have to [start from scratch](/2026/12/04/santricity-client-nodejs.html).

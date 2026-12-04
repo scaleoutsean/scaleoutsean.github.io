@@ -2,6 +2,8 @@
 
 How to connect to E-Series with JavaScript client
 
+## How to do it?
+
 - Simplest answer: create your client
 - The other one: [use my SANtricity client library](https://github.com/scaleoutsean/santricity-client)
 
@@ -29,4 +31,10 @@ client.reports.mappings()
 }
 ```
 
-Which one is correct or "better", that depends. YMMV.
+## Conclusion
+
+Which one is correct or "better", that depends. 
+
+If you just need to create or delete a volume, DIY is fine. YMMV.
+
+I'll use my library because it does stuff. I could use it to build a fancy Proxmox plugin and work around the [NVMe/RoCE sabotage in Proxmox 9.3](/2026/11/26/promox-93-netapp-solidfire-plugin.html#nvme-support-circus).
