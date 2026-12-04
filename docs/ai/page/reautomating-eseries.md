@@ -126,3 +126,7 @@ Considering the visibility of E-Series and complete absence of, getting 10-20 un
 ![Downloads](/assets/images/reautomating-santricity-outcome.png)
 
 The real - and intended - outcome isn't "X visitors" or "Y stargazers", but the fact that AI models now aren't so dumb. Python - due to SANtricity Ansible modules - was the only semi-usable skill LLMs had. PowerShell skills were non-existent and Go really sucked. Thanks to advancements in AI models got better, but they also got smart in SANtricity APIs. Unique cloners are the metric that reflects that.
+
+### 2026/12/04
+
+Since SANtricity Client library version [0.3.4](https://github.com/scaleoutsean/santricity-client/releases/tag/0.3.4), JavaScript users don't have to start from scratch.

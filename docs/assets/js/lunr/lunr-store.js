@@ -2939,6 +2939,12 @@ var store = [{
         "url": "/2026/12/01/storagegrid-mcp-opensharing.html",
         "teaser": null
       },{
+        "title": "NodeJS client for SANtricity (NetApp E-Series)",
+        "excerpt":"Simplest answer: create your client The other one: use my SANtricity client library import { createClient } from \"santricity-client\"; const client = await createClient({ baseUrl: \"https://array01.example.com:8443/devmgr/v2\", username: \"admin\", password: \"secret\", systemId: \"600A098000F63714000000005E79C17C\", releaseVersion: \"12.1\", }); try { const pools = await client.call(\"pools.list\"); const volume = await client.call(\"volumes.get\", [\"02000000...\"]); const custom...","categories": ["storage","e-series"],
+        "tags": ["netapp","javascript","nodejs"],
+        "url": "/2026/12/04/santricity-client-nodejs.html",
+        "teaser": null
+      },{
     "title": "About this site",
     "excerpt":"About me I create solutions. The blog title and motto come from the theory of human action (praxeology). Disclaimer The content of this site and opinions expressed on it are personal. The site does not provide technical or other advice to my employer’s customers or other people out there. Content...","url": "https://blog.scaleoutsean.com/about/"
   },{
@@ -2958,7 +2964,7 @@ var store = [{
     "excerpt":"About this site Posts by Category Docochat Docosearch Home Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi performance api python f5 ingress...","url": "https://blog.scaleoutsean.com/page-archive/"
   },{
     "title": "Post Archive",
-    "excerpt":"OpenSharing enhances security of MCP with on-premises Object Stores 2026-12-01 00:00 2 minute read OpenSharing enhances security of MCP used with on-premises object stores StorageGRID archiving - how it started vs how it’s going 2026-11-29 00:00 2 minute read How It Started vs. How It’s Going - from archive to...","url": "https://blog.scaleoutsean.com/archive/"
+    "excerpt":"NodeJS client for SANtricity (NetApp E-Series) 2026-12-04 00:00 less than 1 minute read Orchestrate SANtricity from JavaScript and NodeJS OpenSharing enhances security of MCP with on-premises Object Stores 2026-12-01 00:00 2 minute read OpenSharing enhances security of MCP used with on-premises object stores StorageGRID archiving - how it started vs...","url": "https://blog.scaleoutsean.com/archive/"
   },{
     "title": "Projects",
     "excerpt":"Presentations This is a recent and experimental section added in April 2026. I manually create simple, accessible presentation-like notes in the HTML format for the situations where sharing in the browser is better overall. Presentation Description NetApp E-Series in Proxmox Ecosystem Presentation on NetApp E-Series with Proxmox (PVE, PBS) NetApp...","url": "https://blog.scaleoutsean.com/projects.html"
@@ -4751,6 +4757,12 @@ var store = [{
     "title": "archiving",
     "excerpt":"","url": "https://blog.scaleoutsean.com/tags/archiving/"
   },{
+    "title": "javascript",
+    "excerpt":"","url": "https://blog.scaleoutsean.com/tags/javascript/"
+  },{
+    "title": "nodejs",
+    "excerpt":"","url": "https://blog.scaleoutsean.com/tags/nodejs/"
+  },{
     "title": "projects",
     "excerpt":"","url": "https://blog.scaleoutsean.com/categories/projects/"
   },{
@@ -5041,4 +5053,7 @@ var store = [{
   },{
     "title": "Home",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page70/"
+  },{
+    "title": "Home",
+    "excerpt":"","url": "https://blog.scaleoutsean.com/page71/"
   }]
