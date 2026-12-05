@@ -2940,9 +2940,15 @@ var store = [{
         "teaser": null
       },{
         "title": "NodeJS client for SANtricity (NetApp E-Series)",
-        "excerpt":"How to do it? Simplest answer: create your client The other one: use my SANtricity client library import { createClient } from \"santricity-client\"; const client = await createClient({ baseUrl: \"https://array01.example.com:8443/devmgr/v2\", username: \"admin\", password: \"secret\", systemId: \"600A098000F63714000000005E79C17C\", releaseVersion: \"12.1\", }); try { const pools = await client.call(\"pools.list\"); const volume = await...","categories": ["storage","e-series"],
+        "excerpt":"How can NodeJS users approach SANtricity automation Simplest answer: create your SANtricity client Another answer: use my SANtricity client library for NodeJS server-side program. It uses Node APIs and Pyodide. import { createClient } from \"santricity-client\"; const client = await createClient({ baseUrl: \"https://array01.example.com:8443/devmgr/v2\", username: \"admin\", password: \"secret\", systemId: \"600A098000F63714000000005E79C17C\", releaseVersion:...","categories": ["storage","e-series","projects"],
         "tags": ["netapp","javascript","nodejs","santricity"],
         "url": "/2026/12/04/santricity-client-nodejs.html",
+        "teaser": null
+      },{
+        "title": "Query StorageGRID audit logs from a Web or text UI",
+        "excerpt":"Introduction As those who read this blog may know, SGAC (StorageGRID Auditlog Converter) is no longer OSS, which saves me time and effort. Since the recent update, the utility looks reasonably usable. Because of that, now I can take the next step and do the AI stuff. SGAC can convert...","categories": ["storage","e-series","ai","projects"],
+        "tags": ["netapp","storagegrid","audit","siem","mcp"],
+        "url": "/2026/12/06/sgac-mcp-server-siem-support-storagegrid.html",
         "teaser": null
       },{
     "title": "About this site",
@@ -2964,7 +2970,7 @@ var store = [{
     "excerpt":"About this site Posts by Category Docochat Docosearch Home Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi performance api python f5 ingress...","url": "https://blog.scaleoutsean.com/page-archive/"
   },{
     "title": "Post Archive",
-    "excerpt":"NodeJS client for SANtricity (NetApp E-Series) 2026-12-04 00:00 less than 1 minute read Orchestrate SANtricity from JavaScript and NodeJS OpenSharing enhances security of MCP with on-premises Object Stores 2026-12-01 00:00 2 minute read OpenSharing enhances security of MCP used with on-premises object stores StorageGRID archiving - how it started vs...","url": "https://blog.scaleoutsean.com/archive/"
+    "excerpt":"Query StorageGRID audit logs from a Web or text UI 2026-12-06 00:00 3 minute read SGAC can convert StorageGRID audit log to Parquet and upload those files to an S3 bucket. NodeJS client for SANtricity (NetApp E-Series) 2026-12-04 00:00 less than 1 minute read Orchestrate SANtricity from JavaScript and NodeJS...","url": "https://blog.scaleoutsean.com/archive/"
   },{
     "title": "Projects",
     "excerpt":"Presentations This is a recent and experimental section added in April 2026. I manually create simple, accessible presentation-like notes in the HTML format for the situations where sharing in the browser is better overall. Presentation Description NetApp E-Series in Proxmox Ecosystem Presentation on NetApp E-Series with Proxmox (PVE, PBS) NetApp...","url": "https://blog.scaleoutsean.com/projects.html"

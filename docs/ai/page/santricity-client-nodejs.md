@@ -1,11 +1,11 @@
 # NodeJS client for SANtricity (NetApp E-Series)
 
-How to connect to E-Series with JavaScript client
+How to connect to E-Series with NodeJS
 
-## How to do it?
+## How can NodeJS users approach SANtricity automation
 
-- Simplest answer: create your client
-- The other one: [use my SANtricity client library](https://github.com/scaleoutsean/santricity-client)
+- Simplest answer: create your SANtricity client
+- Another answer: [use my SANtricity client library](https://github.com/scaleoutsean/santricity-client) for NodeJS server-side program. It uses Node APIs and Pyodide.
 
 ```js
 import { createClient } from "santricity-client";
@@ -37,4 +37,4 @@ Which one is correct or "better", that depends.
 
 If you just need to create or delete a volume, DIY is fine. YMMV.
 
-I'll use my library because it does stuff. I could use it to build a fancy Proxmox plugin and work around the [NVMe/RoCE sabotage in Proxmox 9.3](/2026/11/26/promox-93-netapp-solidfire-plugin.html#nvme-support-circus).
+I'll use my library because it does stuff. I could use it to build a fancy Proxmox plugin and work around the [NVMe/RoCE sabotage in Proxmox 9.3](/2026/11/26/promox-93-netapp-solidfire-plugin.html#nvme-support-circus). It'd have to run a NodeJS app server, which would still be annoying, but I'll think about that and some other ideas I have in mind.
