@@ -2976,7 +2976,7 @@ var store = [{
     "excerpt":"About this site Posts by Category Docochat Docosearch Home Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi performance api python f5 ingress...","url": "https://blog.scaleoutsean.com/page-archive/"
   },{
     "title": "Post Archive",
-    "excerpt":"Query StorageGRID audit logs from a Web or text UI 2026-12-06 00:00 3 minute read SGAC can convert StorageGRID audit log to Parquet and upload those files to an S3 bucket. SANmox Web UI for Proxmox with NetApp SANtricity (NVMe/RoCE) 2026-12-06 00:00 4 minute read Fully Web-based app that uses...","url": "https://blog.scaleoutsean.com/archive/"
+    "excerpt":"Query StorageGRID audit logs from a Web or text UI 2026-12-06 00:00 3 minute read SGAC can convert StorageGRID audit log to Parquet and upload those files to an S3 bucket. SANmox Web UI for Proxmox with NetApp SANtricity (NVMe/RoCE) 2026-12-06 00:00 5 minute read Fully Web-based app that uses...","url": "https://blog.scaleoutsean.com/archive/"
   },{
     "title": "Projects",
     "excerpt":"Presentations This is a recent and experimental section added in April 2026. I manually create simple, accessible presentation-like notes in the HTML format for the situations where sharing in the browser is better overall. Presentation Description NetApp E-Series in Proxmox Ecosystem Presentation on NetApp E-Series with Proxmox (PVE, PBS) NetApp...","url": "https://blog.scaleoutsean.com/projects.html"
