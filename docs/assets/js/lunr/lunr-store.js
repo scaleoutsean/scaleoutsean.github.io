@@ -2945,6 +2945,12 @@ var store = [{
         "url": "/2026/12/04/santricity-client-nodejs.html",
         "teaser": null
       },{
+        "title": "SANmox Web UI for Proxmox with NetApp SANtricity (NVMe/RoCE)",
+        "excerpt":"Introduction I’m not a big fan of Proxmox VE’s storage plugin approach and the repeated sabotage of NVMe/RoCE. You can read the details here. Executive summary: If your E-Series uses one of the supported protocols, such as iSCSI, you can use the PVE UI or CLI after you create and...","categories": ["storage","e-series","projects"],
+        "tags": ["netapp","javascript","nodejs","santricity"],
+        "url": "/2026/12/06/eseries-santricity-pve-ui.html",
+        "teaser": null
+      },{
         "title": "Query StorageGRID audit logs from a Web or text UI",
         "excerpt":"Introduction As those who read this blog may know, SGAC (StorageGRID Auditlog Converter) is no longer OSS, which saves me time and effort. Since the recent update, the utility looks reasonably usable. Because of that, now I can take the next step and do the AI stuff. SGAC can convert...","categories": ["storage","e-series","ai","projects"],
         "tags": ["netapp","storagegrid","audit","siem","mcp"],
@@ -2970,7 +2976,7 @@ var store = [{
     "excerpt":"About this site Posts by Category Docochat Docosearch Home Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi performance api python f5 ingress...","url": "https://blog.scaleoutsean.com/page-archive/"
   },{
     "title": "Post Archive",
-    "excerpt":"Query StorageGRID audit logs from a Web or text UI 2026-12-06 00:00 3 minute read SGAC can convert StorageGRID audit log to Parquet and upload those files to an S3 bucket. NodeJS client for SANtricity (NetApp E-Series) 2026-12-04 00:00 less than 1 minute read Orchestrate SANtricity from JavaScript and NodeJS...","url": "https://blog.scaleoutsean.com/archive/"
+    "excerpt":"Query StorageGRID audit logs from a Web or text UI 2026-12-06 00:00 3 minute read SGAC can convert StorageGRID audit log to Parquet and upload those files to an S3 bucket. SANmox Web UI for Proxmox with NetApp SANtricity (NVMe/RoCE) 2026-12-06 00:00 4 minute read Fully Web-based app that uses...","url": "https://blog.scaleoutsean.com/archive/"
   },{
     "title": "Projects",
     "excerpt":"Presentations This is a recent and experimental section added in April 2026. I manually create simple, accessible presentation-like notes in the HTML format for the situations where sharing in the browser is better overall. Presentation Description NetApp E-Series in Proxmox Ecosystem Presentation on NetApp E-Series with Proxmox (PVE, PBS) NetApp...","url": "https://blog.scaleoutsean.com/projects.html"
