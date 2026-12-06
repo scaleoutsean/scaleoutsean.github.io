@@ -11,9 +11,9 @@ Executive summary:
 - NVMe/RoCE lifecycle remains missing, so you need a way to discover and connect. There's SANmox TUI (see the linked post) that can help you with that. Once NVMe connections are in place, you can use `santricity_lvm` plugin to configure Shared LVM datastore.
 
 This post is about another way for **NVMe/RoCE** environments: a Web app that does everything by using:
-- PVE API
-- SANtricity API
-- Passwordless SSH to PVE cluster (same as SANmox TUI)
+- PVE API to Proxmox DC API 
+- SANtricity API to SANtricity API
+- Passwordless SSH to PVE cluster nodes (same approach SANmox TUI takes)
 
 What's the difference compared to SANMox TUI + `santricity_lvm` plugin? It's fully Web-based and still uses `santricity_lvm` plugin because that's required for "custom" storage types such as NVMe/RoCE.
 

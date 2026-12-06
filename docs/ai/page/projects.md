@@ -44,6 +44,7 @@ Most of them are permissive OSS, but since 2026 I invest less in source code mai
 | [SolidFire API Gateway](https://github.com/scaleoutsean/solidfire-wac-gateway) | SolidFire API Gateway (and client) for Windows Admin Center (ASP.NET)|
 | [SolidFire MCP Server](https://github.com/scaleoutsean/solidfire-mcp-server) | SolidFire MCP server (NodeJS) |
 | [santricity-csi](https://github.com/scaleoutsean/santricity-go/tree/master/csi) | Community E-Series CSI driver and Go client library (Go language)|
+| [sanmox-ui](https://github.com/scaleoutsean/sanmox-web-ui?tab=readme-ov-file) | Web UI for NVMe/RoCE-based SANtricity 12.1/PVE 9.3 environments (NodeJS) |
 | [solidfire-csi](https://github.com/scaleoutsean/solidfire-csi/) | Community SolidFire CSI driver (Go language) |
 | [solidfire-go](https://github.com/scaleoutsean/solidfire-go/) | SolidFire Go SDK (Go language) |
 | [SolidBackup](https://github.com/scaleoutsean/solidbackup) | Scripts for rapid cloning and backup job templating with SolidFire (PowerShell, Ansible)|

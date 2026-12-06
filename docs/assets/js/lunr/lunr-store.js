@@ -2969,11 +2969,11 @@ var store = [{
     "title": "Docosearch",
     "excerpt":"   Demo of hybrid search for StorageGRID 12.1   Source is in Markdown-formatted files on S3   Known limitation: search script does not redirect to the NetApp docs site (it can be done, but in my own internal search I have no need for it)         ","url": "https://blog.scaleoutsean.com/docosearch/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/"
   },{
     "title": "Page Archive",
-    "excerpt":"About this site Posts by Category Docochat Docosearch Home Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi performance api python f5 ingress...","url": "https://blog.scaleoutsean.com/page-archive/"
+    "excerpt":"About this site Posts by Category Docochat Docosearch Home of Acting Technologist - blog.scaleoutsean.com Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi...","url": "https://blog.scaleoutsean.com/page-archive/"
   },{
     "title": "Post Archive",
     "excerpt":"Query StorageGRID audit logs from a Web or text UI 2026-12-06 00:00 3 minute read SGAC can convert StorageGRID audit log to Parquet and upload those files to an S3 bucket. SANmox Web UI for Proxmox with NetApp SANtricity (NVMe/RoCE) 2026-12-06 00:00 5 minute read Fully Web-based app that uses...","url": "https://blog.scaleoutsean.com/archive/"
@@ -4859,213 +4859,213 @@ var store = [{
     "title": "instaclustr",
     "excerpt":"","url": "https://blog.scaleoutsean.com/categories/instaclustr/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page2/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page3/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page4/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page5/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page6/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page7/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page8/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page9/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page10/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page11/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page12/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page13/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page14/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page15/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page16/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page17/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page18/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page19/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page20/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page21/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page22/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page23/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page24/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page25/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page26/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page27/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page28/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page29/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page30/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page31/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page32/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page33/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page34/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page35/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page36/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page37/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page38/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page39/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page40/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page41/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page42/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page43/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page44/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page45/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page46/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page47/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page48/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page49/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page50/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page51/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page52/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page53/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page54/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page55/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page56/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page57/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page58/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page59/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page60/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page61/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page62/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page63/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page64/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page65/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page66/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page67/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page68/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page69/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page70/"
   },{
-    "title": "Home",
+    "title": "Home of Acting Technologist - blog.scaleoutsean.com",
     "excerpt":"","url": "https://blog.scaleoutsean.com/page71/"
   }]
