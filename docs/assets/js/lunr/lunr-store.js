@@ -2957,6 +2957,12 @@ var store = [{
         "url": "/2026/12/06/sgac-mcp-server-siem-support-storagegrid.html",
         "teaser": null
       },{
+        "title": "SGII and Parquet for semantic search with StorageGRID",
+        "excerpt":"Introduction Months ago, I wrote a post about an entirely S3-based RAG and chatbot use case. The idea was to demonstrate how we don’t “need a search engine” or “vector database” for all AI use cases. Static S3-based files already work fine for many use cases. This post expands on...","categories": ["storage","e-series","ai","projects"],
+        "tags": ["netapp","storagegrid","search","embeddings","sgii","rag"],
+        "url": "/2026/12/07/sgii-semantic-search-rag-parquet.html",
+        "teaser": null
+      },{
     "title": "About this site",
     "excerpt":"About me I create solutions. The blog title and motto come from the theory of human action (praxeology). Disclaimer The content of this site and opinions expressed on it are personal. The site does not provide technical or other advice to my employer’s customers or other people out there. Content...","url": "https://blog.scaleoutsean.com/about/"
   },{
@@ -2976,7 +2982,7 @@ var store = [{
     "excerpt":"About this site Posts by Category Docochat Docosearch Home Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi performance api python f5 ingress...","url": "https://blog.scaleoutsean.com/page-archive/"
   },{
     "title": "Post Archive",
-    "excerpt":"Query StorageGRID audit logs from a Web or text UI 2026-12-06 00:00 3 minute read SGAC convert StorageGRID audit log to Parquet and upload those files to an S3 bucket. You can query them in-place. SANmox Web UI for Proxmox with NetApp SANtricity (NVMe/RoCE) 2026-12-06 00:00 5 minute read Fully...","url": "https://blog.scaleoutsean.com/archive/"
+    "excerpt":"SGII and Parquet for semantic search with StorageGRID 2026-12-07 00:00 4 minute read An improved datalake-ish RAG demo with Parquet tables on S3 Query StorageGRID audit logs from a Web or text UI 2026-12-06 00:00 3 minute read SGAC convert StorageGRID audit log to Parquet and upload those files to...","url": "https://blog.scaleoutsean.com/archive/"
   },{
     "title": "Projects",
     "excerpt":"Presentations This is a recent and experimental section added in April 2026. I manually create simple, accessible presentation-like notes in the HTML format for the situations where sharing in the browser is better overall. Presentation Description NetApp E-Series in Proxmox Ecosystem Presentation on NetApp E-Series with Proxmox (PVE, PBS) NetApp...","url": "https://blog.scaleoutsean.com/projects.html"
