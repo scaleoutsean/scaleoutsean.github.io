@@ -122,6 +122,6 @@ If, for example, you are a maintenance worker, your mobile app could search pre-
 
 On top of that, notice that live search from mobile or cloud-based clients accesses Parquet over S3 (HTTPS) with a post-quantum-ready firewall in front of it. There's no new firewall port to open, no API to develop for, no custom format to deal with. The cost of this PQC/mobile/hybrid cloud-ready search database is 102 KB of S3 capacity on StorageGRID. 
 
-If you want to make access even easier to manage, us [OpenSharing](/2026/12/01/storagegrid-mcp-opensharing.html) and completely avoid S3 bucket policy management. You get effortless search with OAuth-based access and no S3 management.
+If you want to make access even easier to manage, control access with [OpenSharing](/2026/12/01/storagegrid-mcp-opensharing.html) and completely avoid S3 bucket policy management. You get effortless search with OAuth-based access and no S3 management.
 
 Last but not least, SGII, with the ability to create incremental snapshot inventories, makes it possible to create Parquet based indexes for very large buckets, and from them, create smaller, curated subsets with embeddings (recently only, last version only, public only, etc.) for various use cases.
