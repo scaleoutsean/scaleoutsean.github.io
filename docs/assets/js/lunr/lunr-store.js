@@ -2959,8 +2959,14 @@ var store = [{
       },{
         "title": "SGII and Parquet for semantic search with StorageGRID",
         "excerpt":"Introduction Months ago, I wrote a post about an entirely S3-based RAG and chatbot use case. The idea was to demonstrate how we don’t “need a search engine” or “vector database” for all AI use cases. Static S3-based files already work fine for many use cases. This post expands on...","categories": ["storage","e-series","ai","projects"],
-        "tags": ["netapp","storagegrid","search","embeddings","sgii","rag"],
+        "tags": ["netapp","storagegrid","search","embeddings","sgii","rag","FINITE_VECTOR","parquet"],
         "url": "/2026/12/07/sgii-semantic-search-rag-parquet.html",
+        "teaser": null
+      },{
+        "title": "StorageGRID security with AI clients",
+        "excerpt":"When it comes to running AI workloads with StorageGRID, you may not find much information upstream, but you can get some here. The worst thing you can do is to stay where you are (“You are here”) and just let agents join the party. Here are some precautions you can...","categories": ["storage","e-series","ai","projects"],
+        "tags": ["netapp","storagegrid","security","ai","agents","cosi","sandbox"],
+        "url": "/2026/12/08/storagegrid-agents-security.html",
         "teaser": null
       },{
     "title": "About this site",
@@ -2982,7 +2988,7 @@ var store = [{
     "excerpt":"About this site Posts by Category Docochat Docosearch Home Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi performance api python f5 ingress...","url": "https://blog.scaleoutsean.com/page-archive/"
   },{
     "title": "Post Archive",
-    "excerpt":"SGII and Parquet for semantic search with StorageGRID 2026-12-07 00:00 4 minute read An improved datalake-ish RAG demo with Parquet tables on S3 Query StorageGRID audit logs from a Web or text UI 2026-12-06 00:00 3 minute read SGAC convert StorageGRID audit log to Parquet and upload those files to...","url": "https://blog.scaleoutsean.com/archive/"
+    "excerpt":"StorageGRID security with AI clients 2026-12-08 00:00 3 minute read A view on AI security with StorageGRID SGII and Parquet for semantic search with StorageGRID 2026-12-07 00:00 4 minute read An improved datalake-ish RAG demo with Parquet tables on S3 Query StorageGRID audit logs from a Web or text UI...","url": "https://blog.scaleoutsean.com/archive/"
   },{
     "title": "Projects",
     "excerpt":"Presentations This is a recent and experimental section added in April 2026. I manually create simple, accessible presentation-like notes in the HTML format for the situations where sharing in the browser is better overall. Presentation Description NetApp E-Series in Proxmox Ecosystem Presentation on NetApp E-Series with Proxmox (PVE, PBS) NetApp...","url": "https://blog.scaleoutsean.com/projects.html"
@@ -4780,6 +4786,12 @@ var store = [{
   },{
     "title": "nodejs",
     "excerpt":"","url": "https://blog.scaleoutsean.com/tags/nodejs/"
+  },{
+    "title": "FINITE_VECTOR",
+    "excerpt":"","url": "https://blog.scaleoutsean.com/tags/finite-vector/"
+  },{
+    "title": "sandbox",
+    "excerpt":"","url": "https://blog.scaleoutsean.com/tags/sandbox/"
   },{
     "title": "projects",
     "excerpt":"","url": "https://blog.scaleoutsean.com/categories/projects/"

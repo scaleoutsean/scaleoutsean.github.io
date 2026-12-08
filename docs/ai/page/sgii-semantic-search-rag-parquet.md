@@ -108,7 +108,7 @@ The same index contains embeddings for text documents.
 
 ![S3 text document search](/assets/images/storagegrid-sgii-semantic-search-parquet-03-search-result-document-text.png)
 
-Quality of search results is a separate matter. You may want to use separate indexes, different dimensions for text and images, perform chunking on text, use hybrid search, etc. We explored these topics in half a dozen [other](/2026/11/20/sgii-index-storage-grid-inventory-elasticsearch.html) [posts](/2026/10/14/kompromise-instaclustr-opensearch-workflow.html). None of that impact the fact that embeddings are stored in S3-based Parquet files. 
+Quality of search results is a separate matter. You may want to use separate indexes, different dimensions for text and images, perform chunking on text, use hybrid search, etc. We explored these topics in half a dozen [other](/2026/11/20/sgii-index-storage-grid-inventory-elasticsearch.html) [posts](/2026/10/14/kompromise-instaclustr-opensearch-workflow.html). None of that changes the fact that embeddings are stored on S3, in standard Parquet format.
 
 ## Conclusion
 
