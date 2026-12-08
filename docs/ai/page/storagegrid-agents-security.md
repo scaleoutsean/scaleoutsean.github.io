@@ -35,7 +35,7 @@ The idea that StorageGRID or NAS admins should somehow "manage" anything involvi
 
 ![NAS and SG admin vs. Agents](/assets/images/storagegrid-agentic-security-01-nas-fiddling.jpeg)
 
-Authentication and authorization will be managed externally, the way OpenSharing does it. Auditing will also stay outside, because there's no reason to copy these logs to originating S3 or NAS "for consolidation", just like we don't copy PostgreSQL disk access logs to NFS server.
+Authentication and authorization will be managed externally, the way OpenSharing does it. Auditing will also stay outside, because there's no reason to copy these logs to originating S3 or NAS "for consolidation", just like DBAs don't share PostgreSQL WAL logs with the NFS server admin.
 
 S3 can delegate control to tenants via an API (tenants can Put policy files), but even that is not going to work and OpenSharing effectively ended this approach as a tool for dynamic access control.
 
