@@ -2963,6 +2963,12 @@ var store = [{
         "url": "/2026/12/07/sgii-semantic-search-rag-parquet.html",
         "teaser": null
       },{
+        "title": "Thin Provisioning with E-Series on SANtricity 12.1",
+        "excerpt":"The only way to get Thin Provisioning work on SANtricity 12.1:     On E-Series E4000 models (other models won’t work; E5700 and older non-EF worked, too)   with DDP (classic RAID won’t work)   and RAID 6-style (RAID 1-style volumes on DDP won’t work)     ","categories": ["storage","e-series"],
+        "tags": ["santricity","thin","tp","thin-provisioning"],
+        "url": "/2026/12/08/eseries-thin-volumes.html",
+        "teaser": null
+      },{
         "title": "StorageGRID security with AI clients",
         "excerpt":"When it comes to running AI workloads with StorageGRID, you may not find much information upstream, but you can get some here. The worst thing you can do is to stay where you are (“You are here”) and just let agents join the party. Here are some precautions you can...","categories": ["storage","e-series","ai","projects"],
         "tags": ["netapp","storagegrid","security","ai","agents","cosi","sandbox"],
@@ -2988,7 +2994,7 @@ var store = [{
     "excerpt":"About this site Posts by Category Docochat Docosearch Home Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi performance api python f5 ingress...","url": "https://blog.scaleoutsean.com/page-archive/"
   },{
     "title": "Post Archive",
-    "excerpt":"StorageGRID security with AI clients 2026-12-08 00:00 3 minute read A view on AI security with StorageGRID SGII and Parquet for semantic search with StorageGRID 2026-12-07 00:00 4 minute read An improved datalake-ish RAG demo with Parquet tables on S3 Query StorageGRID audit logs from a Web or text UI...","url": "https://blog.scaleoutsean.com/archive/"
+    "excerpt":"StorageGRID security with AI clients 2026-12-08 00:00 3 minute read A view on AI security with StorageGRID Thin Provisioning with E-Series on SANtricity 12.1 2026-12-08 00:00 less than 1 minute read Thin provisioning on SANtricity 12.1 SGII and Parquet for semantic search with StorageGRID 2026-12-07 00:00 4 minute read An...","url": "https://blog.scaleoutsean.com/archive/"
   },{
     "title": "Projects",
     "excerpt":"Presentations This is a recent and experimental section added in April 2026. I manually create simple, accessible presentation-like notes in the HTML format for the situations where sharing in the browser is better overall. Presentation Description NetApp E-Series in Proxmox Ecosystem Presentation on NetApp E-Series with Proxmox (PVE, PBS) NetApp...","url": "https://blog.scaleoutsean.com/projects.html"
@@ -4789,6 +4795,15 @@ var store = [{
   },{
     "title": "FINITE_VECTOR",
     "excerpt":"","url": "https://blog.scaleoutsean.com/tags/finite-vector/"
+  },{
+    "title": "thin",
+    "excerpt":"","url": "https://blog.scaleoutsean.com/tags/thin/"
+  },{
+    "title": "tp",
+    "excerpt":"","url": "https://blog.scaleoutsean.com/tags/tp/"
+  },{
+    "title": "thin-provisioning",
+    "excerpt":"","url": "https://blog.scaleoutsean.com/tags/thin-provisioning/"
   },{
     "title": "sandbox",
     "excerpt":"","url": "https://blog.scaleoutsean.com/tags/sandbox/"
