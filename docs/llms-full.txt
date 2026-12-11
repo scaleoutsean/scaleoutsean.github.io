@@ -10,6 +10,92 @@ scaleoutSean is I create solutions.
 
 ## Posts
 
+### SolidFire Collector v2.2.7
+
+URL: https://blog.scaleoutsean.com/2026/12/11/sfc-solidfire-collector-227.html
+Date: 2026-12-11
+
+## SFC v2.2.7
+
+SolidFire Collector (SFC) [v2.2.7](https://github.com/scaleoutsean/sfc/releases/tag/v2.2.7) has been released.
+
+![InfluxDB Explorer in SFC v2.2.7](/assets/images/sfc-227-00-explorer.png)
+
+**What's new** and noteworthy:
+
+- Refresh of all major packages - InfluxDB 3, SFC base OS and the optional Versity S3 Gateway (if you tier InfluxDB data to Versity S3 Gateway attached to E-Series with NL-SAS, for example)
+- InfluxDB dashboard for SQL language (I finally got to it, as the existing sample dashboard was using the functional, but old InfluxQL)
+- Many small integration fixes related to deployment scripts and packaging
+- Down-sampling plugin has been deprecated because this InfluxDB 3 *minor* update breaks it and I've never heard of anyone who uses it, so why bother fixing it
+
+## SFC and MCP
+
+I think SFC was the first NetApp product (and E-Series was the second) with MCP functionality.
+
+Not the toy MCP server I released for SolidFire, but InfluxDB Explorer that was available when SFC v2 came out in 2025.
+
+That's why this isn't in that "what's new" list: InfluxDB Explorer is still included, and it was updates and refreshed.
+
+I don't mention it because it's new, but because a year and a half later, I have people asking me about MCP as if it's latest and greatest. It is great, but it's not new.
+
+As a reminder, this is how it was and how it still is in v2.2.7:
+
+![MCP server](/assets/images/sfc-227-01-mcp.png)
+
+- (1) in **Configure > Integrations**, pick an LLM shop
+- (2) paste your API KEY
+- (3) use example template from Custom Database Instructions to explain what you're after
+
+And that gives you MCP with natural language queries. Is this perfect? It's not bad (I used it last year, when it supported Grok), but you need to create some instructions for AI to know what's what.
+
+Since I recently released a non-toy [SolidFire MCP Server](https://github.com/scaleoutsean/solidfire-mcp-server/), that thing already has some built-in instructions. [See the post to learn](/2026/11/23/keep-going-with-netapp-solidfire-mcp-server.html) what it doesn't have (hint: access to historic data). So, of course, I've updated SolidFire MCP Server to be able to access the SFC database.
+
+Normally you'd do this (or view the same as panels in Grafana):
+
+![InfluxDB volume stats](/assets/images/sfc-227-02-volume-stats.png)
+
+With MCP:
+
+- InfluxDB Explorer with AI integration can create these queries for you if you ask nicely, so you don't have to click around. The same as it was 2025 - InfluxDB can also push these as panels directly to Grafana - it's very slick
+- SolidFire MCP can query InfluxDB for you, so you don't have to use InfluxDB explorer unless you want to
+
+## Grafana 
+
+The old (still supported, still better) InfluxQL sample dashboard now has a sibling, a SQL dashboard for the modern SQL dialect in InfluxDB 3.
+
+![Grafana with Influx SQL](/assets/images/sfc-227-03-grafana-influx-sql.png)
+
+This dashboard is smaller, but the documentation has had examples in both InfluxQL and SQL, so those can be used to expand the SQL dashboard in minutes.
+
+## SolidFire MCP v1.2.0
+
+This is what I mentioned earlier: if SolidFire MCP can see SFC's database, it can tell you what *was*, not just what is.
+
+![Grafana with Influx SQL](/assets/images/sfc-227-04-solidfire-mcp.png)
+
+- (1) it freakin' works! I mean, SolidFire MCP server can look up stuff in the SFC database
+- (2) it's funny that SolidFire demo VM is restricted to 1 node maximum, but the API says 3 nodes are the minimum (which is true, for actual SolidFire clusters)
+
+## Any good?
+
+I don't know about SFC - decide by yourself - but what one can sense from (2) is that, because the API is not garbage, MCP works quite well with SFC. Credit for this goes to SolidFire designers and "AI industry".
+
+While SFC may or may not be good, the potential for squeezing more out of SFC with MCP is there. Too bad they've killed the product, so there's not much point in exploiting that.
+
+If I had my own cluster - rather than a Demo VM - I'd do a lot more to develop SolidFire MCP because SolidFire looks like it was made for AI. With a bit of work, both QoS and provisioning can be AIOps-ized without much risk.
+
+## Conclusion
+
+SolidFire was end-of-sale'd years ago. Not much has been done to improve it this entire decade. The number of users is dwindling. In the recent months, SFC has had 0 downloads per month. And yet, I develop for it with pleasure because NetApp has nothing else that comes even close.
+
+SFC v2.2.7 and SolidFire MCP Server v1.2.0 can make SolidFire more valuable for anyone who still uses it.
+
+Since v2, SFC has had no "roadmap" (i.e. I didn't have firm plans for it), but I may still add features to both.
+
+> PSA: don't forget that it's easy to [protect your SolidFire API endpoint with TLS v1.3 and post-quantum cryptography (PQC)](/2025/10/10/post-quantum-crypto-proxy-for-solidfire-eseries-api.html)
+
+---
+
 ### StorageGRID security with AI clients
 
 URL: https://blog.scaleoutsean.com/2026/12/08/storagegrid-agents-security.html
@@ -28,7 +114,7 @@ Here are some precautions you can take today.
 - (3) If you use my `sg-cosi` driver - as opposed to NetApp Trident COSI - you can create read-only bucket snapshots and use them from *anywhere* (not just Kubernetes). The same repo has SGII, a utility for incremental inventory building. These can be used to make AI workflows more secure, as explained [here](/2026/11/09/sgii-for-agentic-hybrid-cloud-use-cases.html). If you use Trident COSI, no other COSI driver is supported in the same Kubernetes cluster; while that makes perfect sense, Trident COSI users have to implement own SGII-like utility and snapshot-based COSI leases are out of question by definition as long as it's not Trident COSI that provides them
 - (4) SGII is what lets you clone buckets and "hide" most of the stuff you don't want exposed (by applying custom bucket policies - see the image below). 
 - (5) Then there's OpenSharing. Not from NetApp, but in general. As explained [here](/2026/12/01/storagegrid-mcp-opensharing.html) and elsewhere, it's very beneficial because it moves access and authorization from "storage admins" and to the places where they're supposed to be managed. I have my own implementation. As of now, StorageGRID doesn't, so you need to build your own or play with my OpenSharing server implementation.
-- (6) Traffic classification policies are available on StorageGRID load balancers. You can limit access to buckets to only certain clients or from only specified IP ranges, even *within* the same tenant. That's what should be done for agentic access anyway, both OpenSharing and "direct".
+- (6) Traffic classification policies can help you monitor and throttle traffic by tenant, bucket (or bucket regex), CIDR or load balancer endpoint, even within the same tenant. But it is only to a degree - they don't allow or deny access; use bucket or group policies (for example with `aws:SourceIp`) for that and remember that NAT-ed clients will all look like they're connecting from the same source IP address (which means that, if you're not careful, you could disconnect hundreds of legitimate clients.)
 
 This list is not complete. 
 
@@ -36,13 +122,13 @@ Agents can also share obtained data in a peer-to-peer fashion, so you may run th
 
 Then there's the matter of agent identities, P2P logs related to the exchange of S3 data, and more. Not all of this concerns storage administrators, but they may need visibility into this because such transfers won't even register in StorageGRID access logs.
 
-Out of these six items, I had to build five myself. I'm working on items "7" and "8".
+Out of first six items, I had to build five myself. I'm working on items "7" and "8".
 
 ### S3 vs NAS
 
 I hear people discuss how NAS behaves in these situations and how it's "different" from S3 because it manages files.
 
-I don't think NAS plays, or should play, a role here. Only "files" matter (they may be called "objects", until they land in memory or on disk). Files can and will be stored not just in NAS, but in memory, in sandboxes, and passed between agents.
+I don't think NAS plays, or should play, a role here. Only "files" matter (they may be called "objects", until they're copied elsewhere). Files can and will be stored not just in NAS, but in memory, in sandboxes, and passed between agents.
 
 The idea that StorageGRID or NAS admins should somehow "manage" anything involving agents by fiddling with storage settings is absurd!
 
@@ -101,6 +187,8 @@ I suggest using JSON or `New-SANtricityThinVolume` from my PowerShell module.
   "repositorySize": "32"
 }
 ```
+
+Mount 'em with `discard` or use `fstrim` daily to [keep 'em thin](https://docs.netapp.com/us-en/e-series-santricity/sm-storage/comparison-between-thick-volumes-and-thin-volumes.html).
 
 ---
 

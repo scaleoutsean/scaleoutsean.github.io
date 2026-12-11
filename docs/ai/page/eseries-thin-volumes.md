@@ -32,3 +32,5 @@ I suggest using JSON or `New-SANtricityThinVolume` from my PowerShell module.
   "repositorySize": "32"
 }
 ```
+
+Mount 'em with `discard` or use `fstrim` daily to [keep 'em thin](https://docs.netapp.com/us-en/e-series-santricity/sm-storage/comparison-between-thick-volumes-and-thin-volumes.html).

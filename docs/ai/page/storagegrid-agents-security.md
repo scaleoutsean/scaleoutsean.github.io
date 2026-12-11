@@ -15,7 +15,7 @@ Here are some precautions you can take today.
 - (3) If you use my `sg-cosi` driver - as opposed to NetApp Trident COSI - you can create read-only bucket snapshots and use them from *anywhere* (not just Kubernetes). The same repo has SGII, a utility for incremental inventory building. These can be used to make AI workflows more secure, as explained [here](/2026/11/09/sgii-for-agentic-hybrid-cloud-use-cases.html). If you use Trident COSI, no other COSI driver is supported in the same Kubernetes cluster; while that makes perfect sense, Trident COSI users have to implement own SGII-like utility and snapshot-based COSI leases are out of question by definition as long as it's not Trident COSI that provides them
 - (4) SGII is what lets you clone buckets and "hide" most of the stuff you don't want exposed (by applying custom bucket policies - see the image below). 
 - (5) Then there's OpenSharing. Not from NetApp, but in general. As explained [here](/2026/12/01/storagegrid-mcp-opensharing.html) and elsewhere, it's very beneficial because it moves access and authorization from "storage admins" and to the places where they're supposed to be managed. I have my own implementation. As of now, StorageGRID doesn't, so you need to build your own or play with my OpenSharing server implementation.
-- (6) Traffic classification policies are available on StorageGRID load balancers. You can limit access to buckets to only certain clients or from only specified IP ranges, even *within* the same tenant. That's what should be done for agentic access anyway, both OpenSharing and "direct".
+- (6) Traffic classification policies can help you monitor and throttle traffic by tenant, bucket (or bucket regex), CIDR or load balancer endpoint, even within the same tenant. But it is only to a degree - they don't allow or deny access; use bucket or group policies (for example with `aws:SourceIp`) for that and remember that NAT-ed clients will all look like they're connecting from the same source IP address (which means that, if you're not careful, you could disconnect hundreds of legitimate clients.)
 
 This list is not complete. 
 
@@ -23,13 +23,13 @@ Agents can also share obtained data in a peer-to-peer fashion, so you may run th
 
 Then there's the matter of agent identities, P2P logs related to the exchange of S3 data, and more. Not all of this concerns storage administrators, but they may need visibility into this because such transfers won't even register in StorageGRID access logs.
 
-Out of these six items, I had to build five myself. I'm working on items "7" and "8".
+Out of first six items, I had to build five myself. I'm working on items "7" and "8".
 
 ### S3 vs NAS
 
 I hear people discuss how NAS behaves in these situations and how it's "different" from S3 because it manages files.
 
-I don't think NAS plays, or should play, a role here. Only "files" matter (they may be called "objects", until they land in memory or on disk). Files can and will be stored not just in NAS, but in memory, in sandboxes, and passed between agents.
+I don't think NAS plays, or should play, a role here. Only "files" matter (they may be called "objects", until they're copied elsewhere). Files can and will be stored not just in NAS, but in memory, in sandboxes, and passed between agents.
 
 The idea that StorageGRID or NAS admins should somehow "manage" anything involving agents by fiddling with storage settings is absurd!
 

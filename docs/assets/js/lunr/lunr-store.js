@@ -2975,6 +2975,12 @@ var store = [{
         "url": "/2026/12/08/storagegrid-agents-security.html",
         "teaser": null
       },{
+        "title": "SolidFire Collector v2.2.7",
+        "excerpt":"SFC v2.2.7 SolidFire Collector (SFC) v2.2.7 has been released. What’s new and noteworthy: Refresh of all major packages - InfluxDB 3, SFC base OS and the optional Versity S3 Gateway (if you tier InfluxDB data to Versity S3 Gateway attached to E-Series with NL-SAS, for example) InfluxDB dashboard for SQL...","categories": ["storage","solidfire","projects"],
+        "tags": ["influxdb","mcp","monitoring","metrics","pqc"],
+        "url": "/2026/12/11/sfc-solidfire-collector-227.html",
+        "teaser": null
+      },{
     "title": "About this site",
     "excerpt":"About me I create solutions. The blog title and motto come from the theory of human action (praxeology). Disclaimer The content of this site and opinions expressed on it are personal. The site does not provide technical or other advice to my employer’s customers or other people out there. Content...","url": "https://blog.scaleoutsean.com/about/"
   },{
@@ -2994,7 +3000,7 @@ var store = [{
     "excerpt":"About this site Posts by Category Docochat Docosearch Home Page Archive Post Archive Projects Posts by Tag Posts by Year hci kubernetes netapp rancher solidfire github dark mode certificate postman devops plugin provider terraform hcc log logging powershell qos e-series eseries fc fibre channel iscsi performance api python f5 ingress...","url": "https://blog.scaleoutsean.com/page-archive/"
   },{
     "title": "Post Archive",
-    "excerpt":"StorageGRID security with AI clients 2026-12-08 00:00 3 minute read A view on AI security with StorageGRID Thin Provisioning with E-Series on SANtricity 12.1 2026-12-08 00:00 less than 1 minute read Thin provisioning on SANtricity 12.1 SGII and Parquet for semantic search with StorageGRID 2026-12-07 00:00 4 minute read An...","url": "https://blog.scaleoutsean.com/archive/"
+    "excerpt":"SolidFire Collector v2.2.7 2026-12-11 00:00 3 minute read What is new and noteworthy in latest SolidFire Collector StorageGRID security with AI clients 2026-12-08 00:00 3 minute read A view on AI security with StorageGRID Thin Provisioning with E-Series on SANtricity 12.1 2026-12-08 00:00 less than 1 minute read Thin provisioning...","url": "https://blog.scaleoutsean.com/archive/"
   },{
     "title": "Projects",
     "excerpt":"Presentations This is a recent and experimental section added in April 2026. I manually create simple, accessible presentation-like notes in the HTML format for the situations where sharing in the browser is better overall. Presentation Description NetApp E-Series in Proxmox Ecosystem Presentation on NetApp E-Series with Proxmox (PVE, PBS) NetApp...","url": "https://blog.scaleoutsean.com/projects.html"
