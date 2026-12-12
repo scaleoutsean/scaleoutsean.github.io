@@ -52,7 +52,7 @@ The old (still supported, still better) InfluxQL sample dashboard now has a sibl
 
 ![Grafana with Influx SQL](/assets/images/sfc-227-03-grafana-influx-sql.png)
 
-This dashboard is smaller, but the documentation has had examples in both InfluxQL and SQL, so those can be used to expand the SQL dashboard in minutes.
+This dashboard is smaller, but the documentation has had detailed examples in both InfluxQL and SQL for months, so those can be used to expand the SQL dashboard in minutes.
 
 ## SolidFire MCP v1.2.0
 
@@ -80,3 +80,30 @@ SFC v2.2.7 and SolidFire MCP Server v1.2.0 can make SolidFire more valuable for 
 Since v2, SFC has had no "roadmap" (i.e. I didn't have firm plans for it), but I may still add features to both.
 
 > PSA: don't forget that it's easy to [protect your SolidFire API endpoint with TLS v1.3 and post-quantum cryptography (PQC)](/2025/10/10/post-quantum-crypto-proxy-for-solidfire-eseries-api.html)
+
+## Appendix A: SolidFire CSI v1.0.8
+
+I also updated SolidFire CSI, to v1.0.8.
+
+It's crazy that I hadn't updated version strings in the Helm chart for months. It wouldn't have been noticed by those who don't use Helm, but I don't know a single person who uses it, so it's hard to tell.
+
+Updates:
+
+- Base now Go 1.27.5
+- 3rd party dependencies, some non-affecting CVEs
+- Version strings in Helm charts and other places
+- Kubernetes deployment recipe updates: snapshotter, provisioner, etc. updated to latest
+
+I tested with only vanilla Kubernetes 1.36.6 rather than a bunch of distributions this time.
+
+## Appendix B: SFC v2.2.8
+
+About that "I may still add features to both"...
+
+SFC collects only minimum amount of configuration details, because it gathers performance tools. For example, volume attributes (metadata) are collected because they help correlate workloads to metrics.
+
+In that same vein, QoS policy settings are now (v2.2.8) gathered as well. While the correct way would be API logging - which we [can do with Elasticsearch](/2021/10/18/solidfire-syslog-filebeat-logstash-elk-stack) or other applications described in that post - this update collects SolidFire QoS Policy settings once every hour. It could collect once every 10 minutes, but that wouldn't make much difference - you'd still not know what happened between each collection.
+
+Most people don't manage QoS Policies hectically, so hourly is reasonable. Regardless, anyone who wants to rely on this information knows it's gathered hourly and can change the frequency if they want. If you need audit-level logging, check the Elasticsearch post.
+
+With that out of way, SolidFire MCP Server now can view historic QoS policy changes. Next: *MOAR* SolidFire MCP Server tools!
