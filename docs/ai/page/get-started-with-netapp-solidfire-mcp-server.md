@@ -2,6 +2,8 @@
 
 Build your SolidFire MCP server in minutes
 
+**UPDATE (2026/12):** Get the real thing [here](https://github.com/scaleoutsean/solidfire-mcp-server).
+
 - [Introduction](#introduction)
 - [MCP](#mcp)
 - [Use cases?](#use-cases)

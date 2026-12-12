@@ -1794,7 +1794,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Build NetApp SolidFire MCP server",
-        "excerpt":"Introduction MCP Use cases? Get, set, and security Conclusion Additional reading Introduction I noticed some storage vendors have been highlighting their “commitment” to AI by posting about their MCP servers. I’ve received zero queries about GenAI, AIOps and such in the context of SolidFire. But: I know SolidFire is fine...","categories": ["storage","ai","solidfire"],
+        "excerpt":"UPDATE (2026/12): Get the real thing here. Introduction MCP Use cases? Get, set, and security Conclusion Additional reading Introduction I noticed some storage vendors have been highlighting their “commitment” to AI by posting about their MCP servers. I’ve received zero queries about GenAI, AIOps and such in the context of...","categories": ["storage","ai","solidfire"],
         "tags": ["agent","ai","mcp","netapp","solidfire"],
         "url": "/2025/05/20/get-started-with-netapp-solidfire-mcp-server.html",
         "teaser": null

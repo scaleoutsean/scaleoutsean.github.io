@@ -19,7 +19,7 @@ SolidFire Collector (SFC) [v2.2.7](https://github.com/scaleoutsean/sfc/releases/
 
 I think SFC was the first NetApp product (and E-Series was the second) with MCP functionality.
 
-Not the toy MCP server I released for SolidFire, but InfluxDB Explorer that was available when SFC v2 came out in 2025.
+Not the [toy MCP server](/2025/05/20/get-started-with-netapp-solidfire-mcp-server.html) for SolidFire in 2025/H1, but InfluxDB Explorer that was available when SFC v2 came out in 2025.
 
 That's why this isn't in that "what's new" list: InfluxDB Explorer is still included, and it was updates and refreshed.
 
@@ -96,9 +96,11 @@ Updates:
 
 I tested with only vanilla Kubernetes 1.36.6 rather than a bunch of distributions this time.
 
+Then I updated it one more time...v1.0.9 can optionally provide extra information that can be useful to SolidFire MCP Server.
+
 ## Appendix B: SFC v2.2.8
 
-About that "I may still add features to both"...
+More about that "I may still add features to both"...
 
 SFC collects only minimum amount of configuration details, because it gathers performance tools. For example, volume attributes (metadata) are collected because they help correlate workloads to metrics.
 
@@ -106,4 +108,10 @@ In that same vein, QoS policy settings are now (v2.2.8) gathered as well. While 
 
 Most people don't manage QoS Policies hectically, so hourly is reasonable. Regardless, anyone who wants to rely on this information knows it's gathered hourly and can change the frequency if they want. If you need audit-level logging, check the Elasticsearch post.
 
-With that out of way, SolidFire MCP Server now can view historic QoS policy changes. Next: *MOAR* SolidFire MCP Server tools!
+With that out of way, SolidFire MCP Server now can view historic QoS policy changes. Now, SolidFire MCP is smarter.
+
+![SolidFire MCP knows volumes' past and present](/assets/images/sfc-227-05-solidfire-mcp-knows-volumes.png)
+
+It's smarter about Kubernetes, too. The point isn't about there being this feature, but that SolidFire makes this *easy*.
+
+![SolidFire MCP knows CSI](/assets/images/sfc-227-06-solidfire-mcp-knows-solidfire-csi.png)
