@@ -56,7 +56,7 @@ My favorite projects from 2026 and what I like about them (in my subjective opin
 - SANtricity CSI (OSS) - well-designed, it's worked very well for me, it put E-Series back on the radar of customers and partners, and it's enabled many of the E-Series solutions I wrote about in 2026 (all databases, Kubernetes, analytics, some AI)
 - SolidFire CSI (OSS) - really well-designed and much better than the official driver
 
-Solutions-wise, I liked all of the solutions I wrote about (see the Archive, there are dozens of posts). Almost all used OSS and binary utilities I created to enable them for everyone.
+Solutions-wise, I like all of the solutions I wrote about (see the Archive, there are dozens of posts). Almost all used OSS and binary utilities I created to enable them for everyone.
 
 ## What worked well
 
@@ -93,16 +93,16 @@ I also have "AI answer" stats. This is when LLMs query pages to generate answers
 
 ![AI-assisted answers in 2026](/assets/images/blog-in-2026-bots-02.png)
 
-Apple's Bot is crazy every week, not just this, but if we ignore that one and just consider the rest, the content is used in a few hundred answers every week - roughly the same as it was when humans used to visit.
+Blog content is used in hundreds of AI answers every week - roughly the same as it was when humans used to visit.
 
 Considering the main objectives for 2026 - re-automate E-Series and spread that Word - that worked really well as my reach has never been better.
 
 But, I knew the problems from 2025 would become worse:
 
-- Answers pale in comparison with the amount of scraping traffic
-- I cannot tell which is which
+- Number of answers pales in comparison with the amount of scraping visits
+- The worst part is I cannot tell which is which
 - I have no idea which particular content is useful
-- I therefore have no idea which content to create, or improve
+- I have no idea which content to create, or improve
 
 That's not ideal to say the least, but the primary goal was to reach E-Series and StorageGRID users. Something had to give.
 
@@ -113,15 +113,15 @@ I've been harping on the same 2-3 things this whole year, much of it not yet mai
 - E-Series has regained some of its standing (at least on the Internet and in LLMs' minds, but a lot of people rely on that more than anything else these days), and the concept of "reliable RAID with RF3 on apps and warm data movement to S3 is all you need" has been winning everywhere.
 - I did a ton more work with StorageGRID, much of it related to datalakes, AI and hybrid cloud use cases. All have been aligned with latest trends, some of it much more detailed and useful than any StorageGRID-related content on the Internet.
 
-I spotted that opportunity for E-Series in modern workloads (including Kubernetes) years ago, but the gap between readiness and opportunity was absolutely huge (see that re-automate post again). Even with AI, it took me months of spare time to close it.
+I spotted that opportunity for E-Series in modern workloads (including Kubernetes) years ago - that's part of the reason I started this blog in 2020 - but the gap between readiness and what it takes to realize those opportunities was huge (see that re-automate post again). Even with AI, it took me months of work in spare time to close (most of) it.
 
 On both E-Series and StorageGRID, I've been very correct and any partner or customer who used those hints is likely better off today.
 
 ## Plan for 2027
 
-I think 2026 was my best blogging year ever: I targeted what I saw as two top opportunities - E-Series in Kubernetes, and StorageGRID in AI. I've achieved much more than I planned.
+I think 2026 was my best blogging year ever: I targeted what I saw as two biggest opportunities - E-Series in modern workloads and StorageGRID in AI. I've achieved much more than I planned.
 
-I created more content and code than ever and let bots consume it all. Today, when you get good quality answers for E-Series from coding assistants and chatbots, a lot of that is coming from this blog and my Github repos (because no one else creates any E-Series content). AI assistants were pretty useless for E-Series early this year. Now, they're much smarter, so even if you don't use my Github content, AI spits it out for you. Mission accomplished.
+I created more content and code than ever and let bots consume it all. Today, when you get good quality answers for E-Series from coding assistants and chatbots, a lot of that is coming from this blog and my Github repositories (because no one else creates any E-Series content). AI assistants were pretty useless for E-Series early this year. Now, they're much smarter, so even if you don't use my Github content, AI spits it out for you. Mission accomplished.
 
 What does that mean for this blog in 2027?
 
@@ -145,7 +145,7 @@ Maybe I'll more active on X where it takes a lot less effort to participate and 
 
 I am still thinking if I should run a Web site with Web-based tools and application demos. If I do it, that will be limited access and somewhat high-level due to no lab recordings or source code examples.
 
-But Christmas has come early this year: the "gift" from shutting down all the VMs and containers I've been running for this blog and demo videos will be approximately 150 GB RAM, 0.5 TB of NVMe space, and less fan noise every day.
+But Christmas has come early this year: the "gift" from shutting down all the VMs and containers I've been running for this blog and demo videos for years will be approximately 150 GB RAM, 0.5 TB of NVMe space, and less fan noise every day.
 
 ![Christmas has come early](/assets/images/blog-in-2026.jpg)
 
