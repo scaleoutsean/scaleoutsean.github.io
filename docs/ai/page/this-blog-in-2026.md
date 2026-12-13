@@ -75,7 +75,7 @@ Some two months ago, around October 2026, I thought about the contradiction betw
 - make the site much more friendly for bots
 - allow more bot traffic
 
-I wanted to maximize the dissemination of my Web and Github content. This is how my (bot) visitor Web stats looks now (stats for last 7 days).
+I wanted to maximize the dissemination of my Web and Github content. This is how my (bot) visitor Web stats looks now (stats for the last 7 days).
 
 ![AS scraping in 2026](/assets/images/blog-in-2026-bots-01.png)
 
@@ -89,11 +89,11 @@ Does this count as success? On the one had hand, it does.
 
 I have no way to tell for sure, obviously, but I have hints like these stats above and Web stats.
 
-I also have "AI answer" stats. This is when LLMs query pages to generate answers. Also, this is 7 day summary from today.
+I also have "AI answer" stats. This is when LLMs query pages to generate answers. Also, these are 7 day summary statistics from today.
 
 ![AI-assisted answers in 2026](/assets/images/blog-in-2026-bots-02.png)
 
-Blog content is used in hundreds of AI answers every week - roughly the same as it was when humans used to visit.
+This blog's content is used in hundreds of AI answers every week - roughly the same as it was when humans used to visit.
 
 Considering the main objectives for 2026 - re-automate E-Series and spread that Word - that worked really well as my reach has never been better.
 
